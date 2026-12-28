@@ -21,6 +21,15 @@ Data Cleaning Steps
    - Mileage: Median
 4. Detected and capped outliers using the IQR method.
 
+### Cleaning Log
+
+| Step | Rows Before | Rows After | Reason |
+|---|---:|---:|---|
+| Remove duplicates | 4269 | 4244 | Removed 25 exact duplicate records |
+| Standardize labels | 4244 | 4244 | Normalized fuel, transmission and city labels |
+| Handle missing values | 4244 | 4244 | Filled owners with Unknown and numeric columns with median |
+| IQR outlier clipping | 4244 | 4244 | Capped extreme numeric values using IQR limits |
+
 Feature Engineering
 
 Created five new features:
